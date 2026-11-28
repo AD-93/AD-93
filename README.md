@@ -72,7 +72,7 @@ Simulated support tickets covering account lockouts, permissions, mapped drives 
 
 ## Certifications & Training
 
-- CompTIA [exact cert name and code]
+- CompTIA Security + SY0-701
 - CompTIA A+ (in progress)
 
 ## Connect
